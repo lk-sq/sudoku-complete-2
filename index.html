@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Sudoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SUDOKU</h1>
+            <div class="controls">
+                <button id="newGame" class="btn">New Game</button>
+                <button id="checkSolution" class="btn">Check</button>
+                <button id="solvePuzzle" class="btn">Solve</button>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-board">
+                <div id="sudoku-grid"></div>
+            </div>
+            
+            <div class="number-pad">
+                <div class="numbers">
+                    <button class="num-btn" data-number="1">1</button>
+                    <button class="num-btn" data-number="2">2</button>
+                    <button class="num-btn" data-number="3">3</button>
+                    <button class="num-btn" data-number="4">4</button>
+                    <button class="num-btn" data-number="5">5</button>
+                    <button class="num-btn" data-number="6">6</button>
+                    <button class="num-btn" data-number="7">7</button>
+                    <button class="num-btn" data-number="8">8</button>
+                    <button class="num-btn" data-number="9">9</button>
+                </div>
+                <button id="clearCell" class="btn clear-btn">Clear</button>
+            </div>
+        </main>
+        
+        <div id="message" class="message"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
